@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+    font-family: Arial, sans-serif;
+}
+body{
+    align-items: flex-start;
+    justify-content: center;
+    background: #f2f2f2;
+}
+header{
+    display: flex;
+    
+    align-items: flex-start;
+    justify-content: center;
+    background: #ffffff;
+}
+.navbar{
+    
+    position: relative;
+    width: 100vh;
+    max-width: 100%;
+    background: #222;
+    border-radius: 15px 15px 0 0;
+    box-shadow:0 -3px 10 rgba(16, 15, 15, 0.3) ;
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    position: relative;
+}
+.navbar ul li{
+    flex: 1;
+    text-align: center;
+    z-index: 1;
+}
+.navbar ul li a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    color: #aaa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.navbar ul li.active a{
+    color: #839d0f;
+}
+.navbar ul li a i{
+     font-size: 22px;
+     margin-bottom: 12px;
+}
+.navbar ul li a span{
+    font-size: 12px;
+}
+.indicator{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 20%;
+    height: 3px;
+    background: #ec0404;
+    border-radius: 2px;
+    transition: 0.4s ease-in-out;
+}
+main{
+    margin: 100px;
+    height: 50vh;
+    padding: 100px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: #839d0f;
+    box-sizing: border-box;
+    border: black dashed 10px;
+}
+footer{
+    height: 48px;
+    padding:19px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
